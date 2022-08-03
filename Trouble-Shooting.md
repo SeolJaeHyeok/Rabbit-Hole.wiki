@@ -55,6 +55,11 @@
 
 <img width="500" alt="스크린샷 2022-08-03 오후 3 35 23" src="https://user-images.githubusercontent.com/71430291/182540365-acd69bad-92c5-4757-aed8-c044ac8948f8.png">
 
+<br />
+<br />
+사실 이 방법은 그리 좋은 방법이라고 생각하지는 않아서 `react-hook-form`에 대해서 조금 더 학습을 한 이후에 
+<br />
+명시적으로 값을 추가해주는 것이 아닌 `react-hook-form`을 활용하여 해결할 수 있는지 찾아볼 예정입니다.
 
 ## 3. React-Query
 
