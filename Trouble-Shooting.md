@@ -18,8 +18,19 @@
 
 
 #### 둘째, 기존 내용을 불러올 때 **문자열로 불러오는 문제**가 발생했습니다.
+프로젝트나 게시글을 수정할 때 사용자는 기존의 정보가 그대로 담겨져 있는 Form을 기대할 것이라고 생각했습니다.
+그래서 아래와 수정을 할 때 기존 데이터를 불러와서 Editor의 `initialValue`로 설정하여 화면에 보여줄 수 있도록 구현했습니다.
 
+<img width="356" alt="스크린샷 2022-08-03 오후 3 09 58" src="https://user-images.githubusercontent.com/71430291/182536444-237f51c1-8663-488e-a239-7280301e62f0.png">
 
+데이터를 불러와 `initialValue`로 설정해 화면에 보여주는 것까지는 성공했지만 문제는 `initialValue`가 Markdown 문법이 적용되는 것이 아닌 단순 문자열로 보이는 것을 확인했습니다.
+이를 해결하기 위해 Editor 컴포넌트 내부에서 `initialValue`가 있는 경우 `setMarkDown` 함수를 활용하여 Markdown이 적용된 결과로 보여질 수 있게 만들어 해결하였습니다.
+
+<img width="566" alt="스크린샷 2022-08-03 오후 3 14 57" src="https://user-images.githubusercontent.com/71430291/182537162-fd6710a5-1225-4ac1-9e8b-df9a63d913a5.png">
+
+<br />
+<br />
+위 두 문제 이외에도 하나의 화면에 Editor가 두 개가 존재하면 발생하는 문제, Form을 제출하면 Editor 내부의 값이 초기화되지 않은 문제 등이 있었지만 무사히 해결할 수 있었습니다.
 
 ## 2. React-Hook-Form
 
