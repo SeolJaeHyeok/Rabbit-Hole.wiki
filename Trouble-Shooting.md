@@ -107,3 +107,6 @@
 이 문제를 해결하기 위해 저희는 `GET /api/projects/:projectId` 요청에서 조회수를 증가시키지 않고 새로운 API를 만들어서 상세페이지로 접근했을 때 `useEffect`를 통해 한 번만 조회수를 증가시키는 방식으로 해결하였습니다.
 
 <img width="502" alt="스크린샷 2022-09-06 오전 2 00 13" src="https://user-images.githubusercontent.com/71430291/188492637-fd9281ce-ef1d-4cec-bc7b-06aa2ffce62b.png">
+<br />
+<br />
+이 방법 또한 `react-query`에 대한 이해가 부족하여 발생한 문제라고 생각해서 `react-query`를 깊이 있게 학습하고 적용해보려고 합니다.
