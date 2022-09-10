@@ -11,8 +11,9 @@
 문제를 해결하기 위해 검색을 해보니 이 문제는 Editor 자체에서 명시적으로 Editor로 포커싱을 해주고 있어서 발생한 문제였습니다.<br />
 사실 사용자가 게시글 상세 페이지로 접근했을 때 기대하는 것은 게시글의 내용이 보여지는 것인데 바로 댓글 입력창으로 포커싱이 된다면 UX적인 관점에서 손해라고 생각해서 이를 해결해야만 했습니다.<br />
 
-`focusing`과 관련하여 Github에 올라온 여러 이슈들
-> [1](https://github.com/nhn/tui.editor/issues/2474)
+
+> `focusing`과 관련하여 Github에 올라온 여러 이슈들
+[1](https://github.com/nhn/tui.editor/issues/2474)
 [2](https://github.com/nhn/tui.editor/issues/1802)
 [3](https://github.com/nhn/tui.editor/issues/1730)
 
