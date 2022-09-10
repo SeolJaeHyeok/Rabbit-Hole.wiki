@@ -11,6 +11,11 @@
 문제를 해결하기 위해 검색을 해보니 이 문제는 Editor 자체에서 명시적으로 Editor로 포커싱을 해주고 있어서 발생한 문제였습니다.<br />
 사실 사용자가 게시글 상세 페이지로 접근했을 때 기대하는 것은 게시글의 내용이 보여지는 것인데 바로 댓글 입력창으로 포커싱이 된다면 UX적인 관점에서 손해라고 생각해서 이를 해결해야만 했습니다.<br />
 
+`focusing`과 관련하여 Github에 올라온 여러 이슈들
+> [1](https://github.com/nhn/tui.editor/issues/2474)
+[2](https://github.com/nhn/tui.editor/issues/1802)
+[3](https://github.com/nhn/tui.editor/issues/1730)
+
 ## 해결 방법
 그래서 저는 Editor가 화면에 보여지는 여부를 체크하는 `isVisible` 상태 값을 하나 정의하고 이 값을 `setTimeout` 함수를 활용하여 의도적으로 조정했습니다. <br />
 <img width="186" alt="스크린샷 2022-08-03 오후 2 59 10" src="https://user-images.githubusercontent.com/71430291/182535036-b57b548e-8907-4100-adec-fa23d16d7925.png">
